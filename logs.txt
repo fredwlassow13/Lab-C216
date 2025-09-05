@@ -1,0 +1,5 @@
+Aluno cadastrado: {'nome': 'Julio', 'email': 'JulioClash@hotmail.com', 'curso': 'GES', 'matricula': '546'}
+Aluno cadastrado: {'nome': 'Mariano', 'email': 'Mariano32@gmail.com', 'curso': 'GEX', 'matricula': '1424'} 
+Aluno cadastrado: {'nome': 'Samuel', 'email': 'Samu190@outlook.com ', 'curso': 'GES', 'matricula': '645'} 
+Aluno Atualizado: {'nome': 'Mariana ', 'email': 'Marianinhah@gmail.com', 'curso': 'GEC', 'matricula': '1422'}
+Aluno Removido: [{'nome': 'Julio', 'email': 'JulioClash@hotmail.com', 'curso': 'GES', 'matricula': '546'}, {'nome': 'Mariana ', 'email': 'Marianinhah@gmail.com', 'curso': 'GEC', 'matricula': '1422'}]
